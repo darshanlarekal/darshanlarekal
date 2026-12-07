@@ -1,0 +1,40 @@
+name: Update profile activity
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Publish public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/profile-readme.md"
+          python3 scripts/profile_activity.py > "$output"
+          if cmp -s README.md "$output"; then
+            echo 'Activity is already current.'
+            exit 0
+          fi
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/README.md" \
+            -f message='Update public GitHub activity' \
+            -f branch="$GITHUB_REF_NAME" \
+            -f sha="$(git rev-parse HEAD:README.md)" \
+            -f content="$(base64 -w0 "$output")" \
+            --jq .commit.html_url

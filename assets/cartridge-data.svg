@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="46" height="32" viewBox="0 0 46 32" shape-rendering="crispEdges">
-  <title>Data cartridge</title>
-  <path fill="#887857" d="M3 2h32v2h4v3h4v21h-3v2H3z"/>
-  <path fill="#2b251b" d="M5 4h28v2h5v3h3v17H5z"/>
-  <path fill="#f1c986" d="M8 7h23v15H8z"/>
-  <path fill="#3d2e18" fill-rule="evenodd" d="M11 9h17v5H11z M13 11v1h2v-1z M18 11v1h7v-1z M11 16h17v5H11z M13 18v1h2v-1z M18 18v1h7v-1z"/>
-  <path fill="#a5987e" d="M34 10h4v2h-4zm0 4h4v2h-4zm0 4h4v2h-4z"/>
-  <path fill="#e2c995" d="M9 26h3v3H9zm5 0h3v3h-3zm5 0h3v3h-3zm5 0h3v3h-3z"/>
-</svg>
