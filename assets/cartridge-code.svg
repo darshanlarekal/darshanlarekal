@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="32" viewBox="0 0 46 32" shape-rendering="crispEdges">
+  <title>Code cartridge</title>
+  <path fill="#587663" d="M3 2h32v2h4v3h4v21h-3v2H3z"/>
+  <path fill="#13271c" d="M5 4h28v2h5v3h3v17H5z"/>
+  <path fill="#a8efac" d="M8 7h23v15H8z"/>
+  <path fill="#163522" d="m14 10-5 5 5 4 2-2-3-2 3-3zm10 0-2 2 3 3-3 2 2 2 5-4zM19 9h3l-4 11h-3z"/>
+  <path fill="#799985" d="M34 10h4v2h-4zm0 4h4v2h-4zm0 4h4v2h-4z"/>
+  <path fill="#e2c995" d="M9 26h3v3H9zm5 0h3v3h-3zm5 0h3v3h-3zm5 0h3v3h-3z"/>
+</svg>

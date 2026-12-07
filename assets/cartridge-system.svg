@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="32" viewBox="0 0 46 32" shape-rendering="crispEdges">
+  <title>Systems cartridge</title>
+  <path fill="#567483" d="M3 2h32v2h4v3h4v21h-3v2H3z"/>
+  <path fill="#172830" d="M5 4h28v2h5v3h3v17H5z"/>
+  <path fill="#9bdced" d="M8 7h23v15H8z"/>
+  <path fill="#173543" fill-rule="evenodd" d="M13 10h13v9H13z M16 12v5h7v-5z M10 11h3v2h-3zm0 4h3v2h-3zm16-4h3v2h-3zm0 4h3v2h-3zM15 8h2v2h-2zm6 0h2v2h-2zm-6 11h2v2h-2zm6 0h2v2h-2z"/>
+  <path fill="#7898a4" d="M34 10h4v2h-4zm0 4h4v2h-4zm0 4h4v2h-4z"/>
+  <path fill="#e2c995" d="M9 26h3v3H9zm5 0h3v3h-3zm5 0h3v3h-3zm5 0h3v3h-3z"/>
+</svg>
