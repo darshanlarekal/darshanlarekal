@@ -10,14 +10,14 @@ I also keep [notes on data structures and algorithms in Python](https://github.c
 
 <!-- activity:start -->
 
-| Public activity | [Last 30 days](https://github.com/search?q=is%3Apublic+author%3Adarshanlarekal+author-date%3A2026-11-06..2026-12-05&type=commits) | [Prior 30 days](https://github.com/search?q=is%3Apublic+author%3Adarshanlarekal+author-date%3A2026-10-07..2026-11-05&type=commits) |
+| Public activity | [Last 30 days](https://github.com/search?q=is%3Apublic+author%3Adarshanlarekal+author-date%3A2026-11-07..2026-12-06&type=commits) | [Prior 30 days](https://github.com/search?q=is%3Apublic+author%3Adarshanlarekal+author-date%3A2026-10-08..2026-11-06&type=commits) |
 | :--- | ---: | ---: |
-| Commits | 9 | 64 |
-| Days with a commit | 1 | 7 |
+| Commits | 21 | 73 |
+| Days with a commit | 1 | 8 |
 | Repos I committed to | 1 | 3 |
 
 Most common repo languages (excluding forks and this profile): JavaScript (2), C++ (1), Dart (1), Jupyter Notebook (1).
 
-Through 05 Dec 2026 (UTC). Commits count public default branches. [Updated daily by GitHub Actions](https://github.com/darshanlarekal/darshanlarekal/actions/workflows/profile-activity.yml).
+Through 06 Dec 2026 (UTC). Commits count public default branches. [Updated daily by GitHub Actions](https://github.com/darshanlarekal/darshanlarekal/actions/workflows/profile-activity.yml).
 
 <!-- activity:end -->
